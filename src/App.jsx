@@ -1,9 +1,10 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import "react-toastify/dist/ReactToastify.css";
 import { ToastContainer } from "react-toastify";
 import Notfound from "./views/Notfound";
 import HomeManagement from "./views/HomeManagement";
 import Home from "./views/Home";
+import CompanyHome from "./views/CompanyHome";
 import HeroSection from "./views/HeroSection";
 import HooBank from "./views/HooBank";
 import Buyhub from "./views/Buyhub";
@@ -19,11 +20,11 @@ import HowWeWork from "./views/HowWeWork";
 function App() {
   return (
     <>
-      <BrowserRouter>
         <ToastContainer position="top-right" limit={1} />
         <div className="w-full">
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<CompanyHome />} />
+            <Route path="/designs" element={<Home />} />
             <Route path="/smart-home" element={<HomeManagement />} />
             <Route path="/hero-section" element={<HeroSection />} />
             <Route path="/hoo-bank" element={<HooBank />} />
@@ -36,7 +37,6 @@ function App() {
             <Route path="*" element={<Notfound />} />
           </Routes>
         </div>
-      </BrowserRouter>
       <svg className="absolute top-0 right-0">
         <defs>
           <clipPath id="wave-hero" clipPathUnits="objectBoundingBox">

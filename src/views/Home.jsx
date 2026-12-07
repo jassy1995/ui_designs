@@ -80,7 +80,7 @@ export default function Home() {
             <div className='grid sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-12'>
                 {
                     designs?.map((route, i) => (
-                        <Link key={i} to={route.path} target="_blank" rel="noopener noreferrer">
+                        <Link key={i} to={`/${route.path}`} target="_blank" rel="noopener noreferrer">
                             <div className=' bg-white dark:bg-slate-900 shadow-1 p-4 rounded-lg sm:rounded-tl-[70px] w-full sm:max-w-[352px] mx-auto cursor-pointer shadow hover:shadow-xl transition h-full'>
                                 <img src={route.src} alt="not exist" className='object-cover h-64 w-full sm:w-80 rounded-lg sm:rounded-tl-[70px] sm:rounded-br-[70px]' />
                                 <div className='mt-4'>

@@ -16,6 +16,7 @@ export default {
         roboto: ["Roboto", "sans-serif"],
         dmSans: ["DM Sans", "sans-serif"],
         poppins: ["Poppins", "sans-serif"],
+        news: ["Newsreader", "Georgia", "serif"],
       },
     },
     screens: {
